@@ -3,7 +3,23 @@
 **Team:** VitalSpark  
 **Solo Leader:** Yuvraj Prafulla Mahajan  
 
-**BriefReady** is a zero-assumption local web application that turns a single pasted client project request (email, chat, or message) into a **quote-grounded**, editable project brief, deliverables checklist, and prioritized client questions.
+**BriefReady** is a zero-assumption web application that turns a single pasted client project request (email, chat, or message) into a **quote-grounded**, editable project brief, deliverables checklist, and prioritized client questions.
+
+---
+
+## Live Deployment
+
+- **Live Demo (Frontend):** https://briefready-indol-alpha.vercel.app
+- **Live API (Backend):** https://briefready-api-9vgk.onrender.com
+- **API Health Check:** https://briefready-api-9vgk.onrender.com/health
+- **Interactive Docs:** https://briefready-api-9vgk.onrender.com/docs
+
+## How to Use (Quick Walkthrough for Judges)
+
+1. Open the Live Demo URL and confirm **API Connected** is green in the top right.
+2. Click **Load sample** (or paste any client email / WhatsApp message) and click **Analyze & Verify Quotes**.
+3. Review the **Vague-Term Warnings**, **Editable Project Brief** (every Confirmed/Unclear item is backed by an exact source quote), **Deliverables Checklist**, and **Client Questions**.
+4. Edit any field inline if needed and use **Copy Brief**, **Copy Checklist**, or **Copy Questions** to copy clean text. All inputs are auto-saved locally in the browser.
 
 ---
 
